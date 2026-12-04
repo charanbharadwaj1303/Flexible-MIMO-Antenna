@@ -1,5 +1,7 @@
 # Flexible MIMO Antenna
 
+![Flexible MIMO Antenna diagram](docs/images/example-flow.svg)
+
 **RF design and antenna simulation**
 
 A flexible MIMO antenna research project. The available summary mentions antenna design and simulation.
@@ -31,3 +33,5 @@ Uses only the Python standard library. Tests check example behaviour with synthe
 Antenna geometry, materials, bending radii, solver files, frequency bands, efficiency, isolation, and measured results are unavailable.
 
 No experimental measurements, simulation plots, research achievements, or hardware performance claims are supplied. Individual contributions and collaborator credits require original records.
+
+See the [reproduction and evidence guide](docs/REPRODUCTION.md) and [validation record](docs/VALIDATION.md).
